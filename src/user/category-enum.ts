@@ -1,7 +1,0 @@
-export class CategoryEnum {
-
-
-    VEGITABLE_POS = 'VEGITABLEPOS';
-    FISH_BILLING = 'FISH_BILLING';
-    VEGITABLE_BILLING = 'VEGITABLE_ORDER';
-}

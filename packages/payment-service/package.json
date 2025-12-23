@@ -1,0 +1,16 @@
+{
+  "name": "@ecommerce/payment-service",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "scripts": { "build": "tsc", "clean": "rm -rf dist" },
+  "dependencies": {
+    "@ecommerce/types": "workspace:*",
+    "@ecommerce/errors": "workspace:*",
+    "@ecommerce/aws-utils": "workspace:*",
+    "@ecommerce/observability": "workspace:*",
+    "stripe": "^14.0.0"
+  },
+  "devDependencies": { "@types/aws-lambda": "^8.10.130", "typescript": "^5.3.0" }
+}
+

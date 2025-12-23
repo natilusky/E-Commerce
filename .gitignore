@@ -1,58 +1,78 @@
-# compiled output
-/dist
-/node_modules
-/build
-/uploads
+# Dependencies
+node_modules/
+.pnpm-store/
+.npm-cache/
+.npmrc
+
+# Build
+dist/
+*.tsbuildinfo
+build/
+*.js.map
+
+# CDK
+cdk.out/
+cdk.context.json
+*.template.json
+
+# Turbo
+.turbo/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
 
 # Logs
-logs
 *.log
 npm-debug.log*
-pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
+pnpm-debug.log*
 
-# OS
-.DS_Store
-
-# Tests
-/coverage
-/.nyc_output
-
-# IDEs and editors
-/.idea
-.project
-.classpath
-.c9/
-*.launch
-.settings/
-*.sublime-workspace
-
-# IDE - VSCode
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-
-# dotenv environment variable files
+# Environment
 .env
+.env.local
+.env.*.local
 .env.development.local
 .env.test.local
 .env.production.local
-.env.local
 
-# temp directory
-.temp
-.tmp
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
 
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
+# Test
+coverage/
+.nyc_output/
+*.lcov
 
-# Diagnostic reports (https://nodejs.org/api/report.html)
-report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
-node_modules
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.temp/
+
+# AWS
+.aws-sam/
+samconfig.toml
+*.zip
+
+# Misc
+*.pem
+*.key
+*.cert

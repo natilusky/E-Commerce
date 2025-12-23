@@ -1,0 +1,14 @@
+{
+  "name": "@ecommerce/pricing-service",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": { "build": "tsc", "clean": "rm -rf dist" },
+  "dependencies": {
+    "@ecommerce/types": "workspace:*",
+    "@ecommerce/aws-utils": "workspace:*",
+    "@ecommerce/observability": "workspace:*"
+  },
+  "devDependencies": { "@types/aws-lambda": "^8.10.130", "typescript": "^5.3.0" }
+}
+

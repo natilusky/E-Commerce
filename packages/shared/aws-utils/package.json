@@ -1,0 +1,16 @@
+{
+  "name": "@ecommerce/aws-utils",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc", "clean": "rm -rf dist" },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.500.0",
+    "@aws-sdk/lib-dynamodb": "^3.500.0",
+    "@aws-sdk/client-eventbridge": "^3.500.0",
+    "@aws-sdk/client-sfn": "^3.500.0",
+    "@aws-sdk/client-secrets-manager": "^3.500.0"
+  },
+  "devDependencies": { "typescript": "^5.3.0", "@types/node": "^20.0.0" }
+}
